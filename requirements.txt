@@ -1,0 +1,44 @@
+# Production Requirements for RSNA Pneumonia Detection API
+
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.0
+
+# Deep Learning
+torch>=2.2.0,<2.9
+torchvision>=0.16.0,<0.20
+ultralytics==8.0.200
+
+# Image Processing
+opencv-python-headless==4.8.1.78
+pillow==10.1.0
+pydicom==2.4.3
+numpy==1.24.3
+
+# Ensemble & Post-processing
+ensemble-boxes==1.0.9
+scikit-learn==1.3.2
+
+# Server & Middleware
+python-jose[cryptography]==3.3.0  # For JWT if needed
+passlib[bcrypt]==1.7.4  # For authentication if needed
+
+# Logging & Monitoring
+python-dotenv==1.0.0
+loguru==0.7.2
+
+# HTTP Client for AI API calls
+httpx==0.25.2
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+
+# Optional: Production WSGI server
+gunicorn==21.2.0
+
+# Optional: Async task queue (for background processing)
+celery==5.3.4
+redis==5.0.1
